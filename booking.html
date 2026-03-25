@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Your Event - Gourmet Brasserie</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🍔 Gourmet Brasserie</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Menu</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="booking.html">Events</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section>
+  <h2>Book Your Event</h2>
+  <p>Fill the form to reserve for birthdays, groups, or corporate events.</p>
+  <form action="mailto:info@gourmetbrasserie.com" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="tel" name="phone" placeholder="Phone Number">
+    <select name="event_type" required>
+      <option value="">Select Event Type</option>
+      <option value="birthday">Birthday</option>
+      <option value="group">Group</option>
+      <option value="corporate">Corporate</option>
+    </select>
+    <input type="date" name="event_date" required>
+    <textarea name="message" placeholder="Additional Details" rows="4"></textarea>
+    <button type="submit">Submit Booking</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Gourmet Brasserie</p>
+</footer>
+</body>
+</html>
