@@ -1,7 +1,28 @@
-body { font-family: Arial, sans-serif; margin:0; padding:0; background:#fff8f0;}
-header { background:#ff6f61; color:white; padding:20px; text-align:center;}
-nav a { color:white; margin:0 10px; text-decoration:none; }
-section { padding:20px; text-align:center;}
-ul { list-style:none; padding:0;}
-li { padding:10px 0;}
-footer { background:#333; color:white; text-align:center; padding:10px;}
+/* style.css - Global styling for the brasserie site */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background:#fff8f0; color:#333; line-height:1.6; }
+a { text-decoration:none; }
+header { background:#ff6f61; color:white; padding:20px; text-align:center; }
+nav ul { display:flex; justify-content:center; list-style:none; margin-top:10px; }
+nav ul li { margin:0 15px; }
+nav ul li a { color:white; font-weight:bold; }
+section { padding:40px 20px; max-width:1200px; margin:0 auto; }
+h2 { margin-bottom:20px; text-align:center; }
+ul { list-style:none; padding:0; }
+li { padding:8px 0; }
+footer { background:#333; color:white; text-align:center; padding:20px; margin-top:20px; }
+
+.btn { display:inline-block; background:#ff6f61; color:white; padding:10px 20px; border-radius:5px; text-decoration:none; margin-top:10px; }
+
+.gallery { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.gallery img { width:250px; border-radius:10px; }
+
+form { max-width:600px; margin:0 auto; display:flex; flex-direction:column; gap:15px; }
+input, textarea, select, button { padding:10px; font-size:1rem; }
+button { background:#ff6f61; color:white; border:none; border-radius:5px; cursor:pointer; }
+
+@media(max-width:768px){
+  nav ul { flex-direction:column; }
+  nav ul li { margin:10px 0; }
+  .gallery img { width:100%; max-width:300px; }
+}
