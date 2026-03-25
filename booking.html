@@ -1,45 +1,271 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Book Your Event - Gourmet Brasserie</title>
-<link rel="stylesheet" href="style.css">
+  <!-- Meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Le Brasserie du Coin — Book an event. Reserve for birthdays, group dining or corporate events in Paris." />
+  <title>Book an Event | Le Brasserie du Coin</title>
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<header>
-  <h1>🍔 Gourmet Brasserie</h1>
-  <nav>
-    <ul>
-      <li><a href="index.html">Menu</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
-      <li><a href="booking.html">Events</a></li>
-    </ul>
-  </nav>
-</header>
 
-<section>
-  <h2>Book Your Event</h2>
-  <p>Fill the form to reserve for birthdays, groups, or corporate events.</p>
-  <form action="mailto:info@gourmetbrasserie.com" method="post" enctype="text/plain">
-    <input type="text" name="name" placeholder="Your Name" required>
-    <input type="email" name="email" placeholder="Your Email" required>
-    <input type="tel" name="phone" placeholder="Phone Number">
-    <select name="event_type" required>
-      <option value="">Select Event Type</option>
-      <option value="birthday">Birthday</option>
-      <option value="group">Group</option>
-      <option value="corporate">Corporate</option>
-    </select>
-    <input type="date" name="event_date" required>
-    <textarea name="message" placeholder="Additional Details" rows="4"></textarea>
-    <button type="submit">Submit Booking</button>
-  </form>
-</section>
+  <!-- ======== Top Info Bar ======== -->
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <span>📍 42 Rue de la Paix, Paris 75001</span>
+      <span>🕐 Mon–Sun 11am – 11pm</span>
+    </div>
+    <div class="top-bar-right">
+      <span>📞 +33 1 23 45 67 89</span>
+    </div>
+  </div>
 
-<footer>
-  <p>© 2026 Gourmet Brasserie</p>
-</footer>
+  <!-- ======== Header & Navigation ======== -->
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Le Brasserie du Coin — Home">
+        Le Brasserie <em>du Coin</em>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="booking.html" class="active">Book an Event</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======== Mobile Nav Overlay ======== -->
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Mobile navigation">
+    <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">✕</button>
+    <a href="index.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="booking.html" class="active">Book an Event</a>
+  </div>
+
+  <!-- ======== Main ======== -->
+  <main>
+    <section class="booking-section page-wrapper" aria-label="Event booking form">
+
+      <!-- Left column: intro & features -->
+      <div class="booking-intro">
+        <span class="section-eyebrow">Reserve Your Experience</span>
+        <h1>Celebrate With Us</h1>
+        <div class="divider" style="margin: 1rem 0 1.5rem;"></div>
+        <p>
+          From intimate birthday dinners to large corporate gatherings,
+          Le Brasserie du Coin offers the perfect atmospheric setting
+          for your next memorable event.
+        </p>
+
+        <div class="booking-features">
+
+          <div class="booking-feature">
+            <div class="booking-feature-icon" aria-hidden="true">🎂</div>
+            <div>
+              <h3>Birthdays</h3>
+              <p>Make another year special with our dedicated celebration menus and festive decorations.</p>
+            </div>
+          </div>
+
+          <div class="booking-feature">
+            <div class="booking-feature-icon" aria-hidden="true">👥</div>
+            <div>
+              <h3>Group Dining</h3>
+              <p>Perfect for family reunions or getting together with old friends in our warm dining room.</p>
+            </div>
+          </div>
+
+          <div class="booking-feature">
+            <div class="booking-feature-icon" aria-hidden="true">💼</div>
+            <div>
+              <h3>Corporate Events</h3>
+              <p>Impress clients or treat your team in our refined, atmospheric dining space.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right column: form -->
+      <div class="form-card" role="form" aria-label="Event request form">
+        <h2>Event Request Form</h2>
+
+        <!--
+          method="post" action="mailto:..." opens the user's default email client.
+          For a real server-side form, replace action with your backend endpoint.
+        -->
+        <form
+          action="mailto:info@brasserieducoin.fr"
+          method="post"
+          enctype="text/plain"
+          novalidate
+        >
+
+          <!-- Name & Email -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input
+                type="text"
+                id="name"
+                name="Name"
+                placeholder="Jean Dupont"
+                required
+                autocomplete="name"
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input
+                type="email"
+                id="email"
+                name="Email"
+                placeholder="jean@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+          </div>
+
+          <!-- Phone & Date -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input
+                type="tel"
+                id="phone"
+                name="Phone"
+                placeholder="+33 6 12 34 56 78"
+                required
+                autocomplete="tel"
+              />
+            </div>
+            <div class="form-group">
+              <label for="date">Event Date *</label>
+              <input
+                type="date"
+                id="date"
+                name="Event Date"
+                required
+              />
+            </div>
+          </div>
+
+          <!-- Event Type -->
+          <div class="form-group">
+            <label for="eventType">Event Type *</label>
+            <select id="eventType" name="Event Type" required>
+              <option value="" disabled selected>Select an event type</option>
+              <option value="Birthday">Birthday Celebration</option>
+              <option value="Group Dining">Group Dining</option>
+              <option value="Corporate Event">Corporate Event</option>
+              <option value="Other">Other Occasion</option>
+            </select>
+          </div>
+
+          <!-- Additional Details -->
+          <div class="form-group">
+            <label for="details">Additional Details</label>
+            <textarea
+              id="details"
+              name="Additional Details"
+              rows="4"
+              placeholder="Number of guests, dietary requirements, special requests..."
+            ></textarea>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" class="btn-submit">
+            Request Reservation
+          </button>
+          <p class="form-note">
+            Clicking submit will open your default email client to send your request directly to our team.
+          </p>
+
+        </form>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- ======== Footer ======== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">Le Brasserie <em>du Coin</em></div>
+        <p>
+          Experience the authentic taste of Paris. Classic brasserie fare,
+          carefully curated wines, and an ambiance that transports you to
+          the heart of France.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter / X">🐦</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li><span>Monday – Friday</span><span>11:00 – 23:00</span></li>
+          <li class="highlight"><span>Saturday – Sunday</span><span>10:00 – 00:00</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Location</h4>
+        <address>
+          <p>📍 42 Rue de la Paix<br>75001 Paris, France</p>
+          <p>📞 +33 1 23 45 67 89</p>
+          <p>✉️ info@brasserieducoin.fr</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Le Brasserie du Coin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ======== JS: Sticky header + Mobile nav ======== -->
+  <script>
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    const hamburger = document.getElementById('hamburger-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const closeBtn  = document.getElementById('mobile-nav-close');
+
+    hamburger.addEventListener('click', () => {
+      mobileNav.classList.add('open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    });
+
+    function closeNav() {
+      mobileNav.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    closeBtn.addEventListener('click', closeNav);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeNav(); });
+  </script>
+
 </body>
 </html>
