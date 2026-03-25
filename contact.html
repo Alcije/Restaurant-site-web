@@ -1,33 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Us - Gourmet Brasserie</title>
-<link rel="stylesheet" href="style.css">
+  <!-- Meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Le Brasserie du Coin — Contact us. Address: 42 Rue de la Paix, Paris 75001. Phone: +33 1 23 45 67 89." />
+  <title>Contact | Le Brasserie du Coin</title>
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<header>
-  <h1>🍔 Gourmet Brasserie</h1>
-  <nav>
-    <ul>
-      <li><a href="index.html">Menu</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
-      <li><a href="booking.html">Events</a></li>
-    </ul>
-  </nav>
-</header>
 
-<section>
-  <h2>Contact Us</h2>
-  <p>Address: 123 Main Street, Paris, France</p>
-  <p>Phone: +33 1 23 45 67 89</p>
-  <p>Email: info@gourmetbrasserie.com</p>
-</section>
+  <!-- ======== Top Info Bar ======== -->
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <span>📍 42 Rue de la Paix, Paris 75001</span>
+      <span>🕐 Mon–Sun 11am – 11pm</span>
+    </div>
+    <div class="top-bar-right">
+      <span>📞 +33 1 23 45 67 89</span>
+    </div>
+  </div>
 
-<footer>
-  <p>© 2026 Gourmet Brasserie</p>
-</footer>
+  <!-- ======== Header & Navigation ======== -->
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Le Brasserie du Coin — Home">
+        Le Brasserie <em>du Coin</em>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="booking.html">Book an Event</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======== Mobile Nav Overlay ======== -->
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Mobile navigation">
+    <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">✕</button>
+    <a href="index.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="booking.html">Book an Event</a>
+  </div>
+
+  <!-- ======== Main ======== -->
+  <main>
+    <section class="contact-section page-wrapper" aria-label="Contact information">
+
+      <!-- Section header -->
+      <div class="section-header">
+        <span class="section-eyebrow">Get in Touch</span>
+        <h1>Contact Us</h1>
+        <div class="divider"></div>
+        <p class="section-lead">
+          Whether you have a question about our menu, want to arrange a private event,
+          or simply want to say bonjour — we'd love to hear from you.
+        </p>
+      </div>
+
+      <!-- Two-column grid -->
+      <div class="contact-grid">
+
+        <!-- Info card -->
+        <div class="contact-card">
+          <h2>Information</h2>
+          <div class="contact-items">
+
+            <!-- Address -->
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">📍</div>
+              <div>
+                <h3>Address</h3>
+                <address>
+                  42 Rue de la Paix<br>
+                  75001 Paris, France
+                </address>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">📞</div>
+              <div>
+                <h3>Phone</h3>
+                <p><a href="tel:+33123456789">+33 1 23 45 67 89</a></p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">✉️</div>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:info@brasserieducoin.fr">info@brasserieducoin.fr</a></p>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">🕐</div>
+              <div>
+                <h3>Hours of Operation</h3>
+                <div class="contact-hours">
+                  <table>
+                    <tbody>
+                      <tr>
+                        <td>Monday – Friday</td>
+                        <td>11am – 11pm</td>
+                      </tr>
+                      <tr class="highlight">
+                        <td>Saturday – Sunday</td>
+                        <td>10am – 12am</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /.contact-items -->
+        </div><!-- /.contact-card -->
+
+        <!-- Map placeholder -->
+        <div class="map-placeholder" aria-label="Map showing restaurant location in Paris">
+          <div class="map-label">
+            <div class="map-pin" aria-hidden="true">📍</div>
+            <span>Visit Us in Paris</span>
+          </div>
+        </div>
+
+      </div><!-- /.contact-grid -->
+
+    </section>
+  </main>
+
+  <!-- ======== Footer ======== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">Le Brasserie <em>du Coin</em></div>
+        <p>
+          Experience the authentic taste of Paris. Classic brasserie fare,
+          carefully curated wines, and an ambiance that transports you to
+          the heart of France.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter / X">🐦</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li><span>Monday – Friday</span><span>11:00 – 23:00</span></li>
+          <li class="highlight"><span>Saturday – Sunday</span><span>10:00 – 00:00</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Location</h4>
+        <address>
+          <p>📍 42 Rue de la Paix<br>75001 Paris, France</p>
+          <p>📞 +33 1 23 45 67 89</p>
+          <p>✉️ info@brasserieducoin.fr</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Le Brasserie du Coin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ======== JS: Sticky header + Mobile nav ======== -->
+  <script>
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    const hamburger = document.getElementById('hamburger-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const closeBtn  = document.getElementById('mobile-nav-close');
+
+    hamburger.addEventListener('click', () => {
+      mobileNav.classList.add('open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    });
+
+    function closeNav() {
+      mobileNav.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    closeBtn.addEventListener('click', closeNav);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeNav(); });
+  </script>
+
 </body>
 </html>
