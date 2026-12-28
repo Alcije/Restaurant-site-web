@@ -1,33 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Meta -->
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://images.unsplash.com; form-action mailto:; base-uri 'none'; object-src 'none'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="La Brasserie du Coin — Gallery. A glimpse into our kitchen and the culinary artistry behind every dish." />
   <title>Gallery | La Brasserie du Coin</title>
-
-  <!-- Shared CSS -->
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-  <!-- ======== Top Info Bar ======== -->
   <div class="top-bar">
     <div class="top-bar-left">
-      <span>📍 42 Rue de la Paix, Paris 75001</span>
-      <span>🕐 Mon–Sun 11am – 11pm</span>
+      <span>42 Rue de la Paix, Paris 75001</span>
+      <span>Mon–Sun 11am – 11pm</span>
     </div>
     <div class="top-bar-right">
-      <span>📞 +33 1 23 45 67 89</span>
+      <span>+33 1 99 00 12 34</span>
     </div>
   </div>
-
-  <!-- ======== Header & Navigation ======== -->
   <header id="site-header">
     <div class="header-inner">
       <a href="index.html" class="logo" aria-label="La Brasserie du Coin — Home">
-        La Brasserie <em>du Coin</em>
+        La Brasserie du Coin
       </a>
 
       <nav aria-label="Main navigation">
@@ -44,8 +39,6 @@
       </button>
     </div>
   </header>
-
-  <!-- ======== Mobile Nav Overlay ======== -->
   <div class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Mobile navigation">
     <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">✕</button>
     <a href="index.html">Menu</a>
@@ -53,26 +46,16 @@
     <a href="contact.html">Contact</a>
     <a href="booking.html">Book an Event</a>
   </div>
-
-  <!-- ======== Main ======== -->
   <main>
     <section class="gallery-section page-wrapper" aria-label="Photo gallery">
-
-      <!-- Section header -->
       <div class="section-header">
-        <span class="section-eyebrow">Visual Taste</span>
         <h1>Our Culinary Gallery</h1>
-        <div class="divider"></div>
         <p class="section-lead">
           A glimpse into the heart of our kitchen. Every dish is crafted with
           passion, precision, and the finest ingredients.
         </p>
       </div>
-
-      <!-- Responsive 3-column grid of 6 images -->
       <div class="gallery-grid">
-
-        <!-- Image 1 -->
         <div class="gallery-item">
           <img
             src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
@@ -83,8 +66,6 @@
             <div class="gallery-item-title">The Classic</div>
           </div>
         </div>
-
-        <!-- Image 2 -->
         <div class="gallery-item">
           <img
             src="https://images.unsplash.com/photo-1586816001966-79b736744398?w=600&q=80"
@@ -95,8 +76,6 @@
             <div class="gallery-item-title">Melted Perfection</div>
           </div>
         </div>
-
-        <!-- Image 3 -->
         <div class="gallery-item">
           <img
             src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=80"
@@ -107,8 +86,6 @@
             <div class="gallery-item-title">Gourmet Tower</div>
           </div>
         </div>
-
-        <!-- Image 4 -->
         <div class="gallery-item">
           <img
             src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&q=80"
@@ -119,8 +96,6 @@
             <div class="gallery-item-title">Double Delight</div>
           </div>
         </div>
-
-        <!-- Image 5 -->
         <div class="gallery-item">
           <img
             src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80"
@@ -131,8 +106,6 @@
             <div class="gallery-item-title">Fresh Ingredients</div>
           </div>
         </div>
-
-        <!-- Image 6 -->
         <div class="gallery-item">
           <img
             src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80"
@@ -144,26 +117,17 @@
           </div>
         </div>
 
-      </div><!-- /.gallery-grid -->
+      </div>
 
     </section>
   </main>
-
-  <!-- ======== Footer ======== -->
   <footer>
     <div class="footer-inner">
       <div class="footer-brand">
-        <div class="logo">La Brasserie <em>du Coin</em></div>
+        <div class="logo">La Brasserie du Coin</div>
         <p>
-          Experience the authentic taste of Paris. Classic brasserie fare,
-          carefully curated wines, and an ambiance that transports you to
-          the heart of France.
+          French brasserie fare and wines by the glass in central Paris.
         </p>
-        <div class="footer-social">
-          <a href="#" aria-label="Instagram">📷</a>
-          <a href="#" aria-label="Facebook">📘</a>
-          <a href="#" aria-label="Twitter / X">🐦</a>
-        </div>
       </div>
 
       <div class="footer-col">
@@ -177,44 +141,18 @@
       <div class="footer-col">
         <h4>Location</h4>
         <address>
-          <p>📍 42 Rue de la Paix<br>75001 Paris, France</p>
-          <p>📞 +33 1 23 45 67 89</p>
-          <p>✉️ info@brasserieducoin.fr</p>
+          <p>42 Rue de la Paix<br>75001 Paris, France</p>
+          <p>+33 1 99 00 12 34</p>
+          <p>info@example.com</p>
         </address>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <p>&copy; 2025 La Brasserie du Coin. All rights reserved. Alice P.</p>
+      <p>&copy; 2026 La Brasserie du Coin. Demo project, not a real restaurant. Alice P.</p>
     </div>
   </footer>
-
-  <!-- ======== JS: Sticky header + Mobile nav ======== -->
-  <script>
-    const header = document.getElementById('site-header');
-    window.addEventListener('scroll', () => {
-      header.classList.toggle('scrolled', window.scrollY > 20);
-    });
-
-    const hamburger = document.getElementById('hamburger-btn');
-    const mobileNav = document.getElementById('mobile-nav');
-    const closeBtn  = document.getElementById('mobile-nav-close');
-
-    hamburger.addEventListener('click', () => {
-      mobileNav.classList.add('open');
-      hamburger.setAttribute('aria-expanded', 'true');
-      document.body.style.overflow = 'hidden';
-    });
-
-    function closeNav() {
-      mobileNav.classList.remove('open');
-      hamburger.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
-    }
-
-    closeBtn.addEventListener('click', closeNav);
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeNav(); });
-  </script>
+  <script src="main.js"></script>
 
 </body>
 </html>

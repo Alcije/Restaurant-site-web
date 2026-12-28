@@ -1,33 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Meta -->
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://images.unsplash.com; form-action mailto:; base-uri 'none'; object-src 'none'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="La Brasserie du Coin — Full menu with burgers, appetizers, drinks and desserts. Classic French brasserie in Paris." />
   <title>Menu | La Brasserie du Coin</title>
-
-  <!-- Shared CSS -->
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-  <!-- ======== Top Info Bar ======== -->
   <div class="top-bar">
     <div class="top-bar-left">
-      <span>📍 42 Rue de la Paix, Paris 75001</span>
-      <span>🕐 Mon–Sun 11am – 11pm</span>
+      <span>42 Rue de la Paix, Paris 75001</span>
+      <span>Mon–Sun 11am – 11pm</span>
     </div>
     <div class="top-bar-right">
-      <span>📞 +33 1 23 45 67 89</span>
+      <span>+33 1 99 00 12 34</span>
     </div>
   </div>
-
-  <!-- ======== Header & Navigation ======== -->
   <header id="site-header">
     <div class="header-inner">
       <a href="index.html" class="logo" aria-label="La Brasserie du Coin — Home">
-        La Brasserie <em>du Coin</em>
+        La Brasserie du Coin
       </a>
 
       <nav aria-label="Main navigation">
@@ -38,15 +33,11 @@
           <li><a href="booking.html">Book an Event</a></li>
         </ul>
       </nav>
-
-      <!-- Mobile hamburger -->
       <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
-
-  <!-- ======== Mobile Nav Overlay ======== -->
   <div class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Mobile navigation">
     <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">✕</button>
     <a href="index.html"   class="active">Menu</a>
@@ -54,47 +45,35 @@
     <a href="contact.html">Contact</a>
     <a href="booking.html">Book an Event</a>
   </div>
-
-  <!-- ======== Main ======== -->
   <main>
-
-    <!-- Hero Section -->
     <section class="hero" aria-label="Hero">
       <div class="hero-bg" role="img" aria-label="Brasserie restaurant interior with warm lighting"></div>
       <div class="hero-overlay"></div>
       <div class="hero-content page-wrapper">
-        <span class="hero-eyebrow">Est. 1924 &bull; Paris</span>
-        <h1>Savor the <em>Extraordinary</em></h1>
+        <h1>Burgers and brasserie classics</h1>
         <p>
-          Experience culinary excellence where classic French tradition meets
-          modern burger craftsmanship in an unforgettable atmosphere.
+          French brasserie cooking and house burgers, open every day on Rue de la Paix.
         </p>
         <div class="hero-buttons">
           <a href="booking.html" class="btn btn-primary">Book a Table</a>
-          <a href="#menu"        class="btn btn-outline">View Menu ↓</a>
+          <a href="#menu"        class="btn btn-outline">View menu</a>
         </div>
       </div>
     </section>
-
-    <!-- Menu Section -->
     <section class="menu-section" id="menu" aria-label="Restaurant menu">
       <div class="section-header">
-        <span class="section-eyebrow">Our Offerings</span>
         <h2>Our Menu</h2>
-        <div class="divider"></div>
       </div>
 
       <div class="menu-grid">
-
-        <!-- Category: Burgers -->
         <div class="menu-category" aria-label="Burgers menu">
-          <h3>Burgers <span>Selection</span></h3>
+          <h3>Burgers</h3>
           <ul class="menu-items">
             <li class="menu-item-row">
               <div class="menu-item-top">
                 <span class="menu-item-name">Classic Brasserie Burger</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$14.99</span>
+                <span class="menu-item-price">€14.99</span>
               </div>
               <p class="menu-item-desc">Grass-fed beef, caramelized onions, gruyère, house sauce, brioche bun.</p>
             </li>
@@ -102,7 +81,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Bacon &amp; Swiss</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$16.99</span>
+                <span class="menu-item-price">€16.99</span>
               </div>
               <p class="menu-item-desc">Smoked thick-cut bacon, aged swiss cheese, crisp lettuce, tomato.</p>
             </li>
@@ -110,15 +89,15 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Mushroom Swiss</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$15.99</span>
+                <span class="menu-item-price">€15.99</span>
               </div>
-              <p class="menu-item-desc">Sauté de wild mushrooms, truffle aioli, melted swiss cheese.</p>
+              <p class="menu-item-desc">Sautéed wild mushrooms, truffle aioli, melted swiss cheese.</p>
             </li>
             <li class="menu-item-row">
               <div class="menu-item-top">
                 <span class="menu-item-name">Spicy BBQ Burger</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$15.99</span>
+                <span class="menu-item-price">€15.99</span>
               </div>
               <p class="menu-item-desc">House BBQ sauce, crispy jalapeños, pepper jack, onion ring.</p>
             </li>
@@ -126,22 +105,20 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Truffle Burger</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$18.99</span>
+                <span class="menu-item-price">€18.99</span>
               </div>
               <p class="menu-item-desc">Wagyu blend, shaved black truffle, brie, arugula, garlic aioli.</p>
             </li>
           </ul>
         </div>
-
-        <!-- Category: Appetizers -->
         <div class="menu-category" aria-label="Appetizers menu">
-          <h3>Appetizers <span>Selection</span></h3>
+          <h3>Appetizers</h3>
           <ul class="menu-items">
             <li class="menu-item-row">
               <div class="menu-item-top">
                 <span class="menu-item-name">Onion Rings</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$7.99</span>
+                <span class="menu-item-price">€7.99</span>
               </div>
               <p class="menu-item-desc">Thick-cut, beer-battered, served with smoked paprika aioli.</p>
             </li>
@@ -149,7 +126,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Mozzarella Sticks</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$8.99</span>
+                <span class="menu-item-price">€8.99</span>
               </div>
               <p class="menu-item-desc">Hand-breaded fresh mozzarella, rustic marinara dipping sauce.</p>
             </li>
@@ -157,7 +134,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Buffalo Wings</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$12.99</span>
+                <span class="menu-item-price">€12.99</span>
               </div>
               <p class="menu-item-desc">Crispy fried, tossed in our signature spicy brasserie sauce.</p>
             </li>
@@ -165,7 +142,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Loaded Nachos</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$10.99</span>
+                <span class="menu-item-price">€10.99</span>
               </div>
               <p class="menu-item-desc">House-made chips, melted cheddar, pico de gallo, jalapeños, sour cream.</p>
             </li>
@@ -173,22 +150,20 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Bruschetta</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$9.99</span>
+                <span class="menu-item-price">€9.99</span>
               </div>
               <p class="menu-item-desc">Toasted baguette, heirloom tomatoes, fresh basil, balsamic glaze.</p>
             </li>
           </ul>
         </div>
-
-        <!-- Category: Drinks -->
         <div class="menu-category" aria-label="Drinks menu">
-          <h3>Drinks <span>Selection</span></h3>
+          <h3>Drinks</h3>
           <ul class="menu-items">
             <li class="menu-item-row">
               <div class="menu-item-top">
                 <span class="menu-item-name">Draft Beer</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$5.99</span>
+                <span class="menu-item-price">€5.99</span>
               </div>
               <p class="menu-item-desc">Selection of local and imported artisanal brews on tap.</p>
             </li>
@@ -196,7 +171,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">House Wine</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$7.99</span>
+                <span class="menu-item-price">€7.99</span>
               </div>
               <p class="menu-item-desc">Curated French red, white, or rosé by the glass.</p>
             </li>
@@ -204,7 +179,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Lemonade</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$4.99</span>
+                <span class="menu-item-price">€4.99</span>
               </div>
               <p class="menu-item-desc">Freshly squeezed, subtly sweetened, served over crushed ice.</p>
             </li>
@@ -212,7 +187,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Craft Cocktails</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$11.99</span>
+                <span class="menu-item-price">€11.99</span>
               </div>
               <p class="menu-item-desc">Signature mixed drinks prepared by our expert mixologists.</p>
             </li>
@@ -220,22 +195,20 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Sparkling Water</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$3.99</span>
+                <span class="menu-item-price">€3.99</span>
               </div>
               <p class="menu-item-desc">Chilled sparkling natural mineral water with a twist of lime.</p>
             </li>
           </ul>
         </div>
-
-        <!-- Category: Desserts -->
         <div class="menu-category" aria-label="Desserts menu">
-          <h3>Desserts <span>Selection</span></h3>
+          <h3>Desserts</h3>
           <ul class="menu-items">
             <li class="menu-item-row">
               <div class="menu-item-top">
                 <span class="menu-item-name">Chocolate Lava Cake</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$8.99</span>
+                <span class="menu-item-price">€8.99</span>
               </div>
               <p class="menu-item-desc">Warm, molten center, served with vanilla bean ice cream.</p>
             </li>
@@ -243,7 +216,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Crème Brûlée</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$7.99</span>
+                <span class="menu-item-price">€7.99</span>
               </div>
               <p class="menu-item-desc">Classic vanilla custard with a caramelized sugar crust.</p>
             </li>
@@ -251,7 +224,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Apple Tart</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$7.99</span>
+                <span class="menu-item-price">€7.99</span>
               </div>
               <p class="menu-item-desc">Rustic puff pastry, caramelized apples, apricot glaze.</p>
             </li>
@@ -259,7 +232,7 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Ice Cream Sundae</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$6.99</span>
+                <span class="menu-item-price">€6.99</span>
               </div>
               <p class="menu-item-desc">Three scoops, hot fudge, toasted almonds, whipped cream, cherry.</p>
             </li>
@@ -267,16 +240,14 @@
               <div class="menu-item-top">
                 <span class="menu-item-name">Cheesecake</span>
                 <span class="menu-item-dots" aria-hidden="true"></span>
-                <span class="menu-item-price">$8.99</span>
+                <span class="menu-item-price">€8.99</span>
               </div>
               <p class="menu-item-desc">New York style, graham cracker crust, seasonal berry compote.</p>
             </li>
           </ul>
         </div>
 
-      </div><!-- /.menu-grid -->
-
-      <!-- Quote & CTA -->
+      </div>
       <div class="menu-quote">
         <blockquote>"Eating is a necessity, but cooking is an art."</blockquote>
         <a href="gallery.html" class="btn btn-outline-dark">View Our Gallery</a>
@@ -285,22 +256,13 @@
     </section>
 
   </main>
-
-  <!-- ======== Footer ======== -->
   <footer>
     <div class="footer-inner">
       <div class="footer-brand">
-        <div class="logo">La Brasserie <em>du Coin</em></div>
+        <div class="logo">La Brasserie du Coin</div>
         <p>
-          Experience the authentic taste of Paris. Classic brasserie fare,
-          carefully curated wines, and an ambiance that transports you to
-          the heart of France.
+          French brasserie fare and wines by the glass in central Paris.
         </p>
-        <div class="footer-social">
-          <a href="#" aria-label="Instagram">📷</a>
-          <a href="#" aria-label="Facebook">📘</a>
-          <a href="#" aria-label="Twitter / X">🐦</a>
-        </div>
       </div>
 
       <div class="footer-col">
@@ -314,50 +276,18 @@
       <div class="footer-col">
         <h4>Location</h4>
         <address>
-          <p>📍 42 Rue de la Paix<br>75001 Paris, France</p>
-          <p>📞 +33 1 23 45 67 89</p>
-          <p>✉️ info@brasserieducoin.fr</p>
+          <p>42 Rue de la Paix<br>75001 Paris, France</p>
+          <p>+33 1 99 00 12 34</p>
+          <p>info@example.com</p>
         </address>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <p>&copy; 2025 La Brasserie du Coin. All rights reserved. Alice P.</p>
+      <p>&copy; 2026 La Brasserie du Coin. Demo project, not a real restaurant. Alice P.</p>
     </div>
   </footer>
-
-  <!-- ======== JS: Sticky header + Mobile nav ======== -->
-  <script>
-    /* Sticky header shadow on scroll */
-    const header = document.getElementById('site-header');
-    window.addEventListener('scroll', () => {
-      header.classList.toggle('scrolled', window.scrollY > 20);
-    });
-
-    /* Mobile nav toggle */
-    const hamburger   = document.getElementById('hamburger-btn');
-    const mobileNav   = document.getElementById('mobile-nav');
-    const closeBtn    = document.getElementById('mobile-nav-close');
-
-    hamburger.addEventListener('click', () => {
-      mobileNav.classList.add('open');
-      hamburger.setAttribute('aria-expanded', 'true');
-      document.body.style.overflow = 'hidden';
-    });
-
-    function closeNav() {
-      mobileNav.classList.remove('open');
-      hamburger.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
-    }
-
-    closeBtn.addEventListener('click', closeNav);
-
-    /* Close on outside click */
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeNav();
-    });
-  </script>
+  <script src="main.js"></script>
 
 </body>
 </html>

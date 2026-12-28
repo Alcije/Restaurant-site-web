@@ -4,31 +4,34 @@
    ============================================================ */
 
 /* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
+@font-face { font-family: 'Libre Caslon Text'; font-weight: 400; font-display: swap; src: url('fonts/libre-caslon-text-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Libre Caslon Text'; font-weight: 700; font-display: swap; src: url('fonts/libre-caslon-text-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Sans 3'; font-weight: 400; font-display: swap; src: url('fonts/source-sans-3-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Sans 3'; font-weight: 600; font-display: swap; src: url('fonts/source-sans-3-latin-600-normal.woff2') format('woff2'); }
 
 /* ============================================================
    CSS Custom Properties (Color Palette)
    Warm brasserie: deep reds, browns, cream, orange accents
    ============================================================ */
 :root {
-  --color-cream:       #FDF6EC;
-  --color-cream-dark:  #F5E6D3;
-  --color-red:         #8B1A1A;
-  --color-red-dark:    #6B1414;
-  --color-red-light:   #C41E3A;
-  --color-brown:       #5C4033;
-  --color-brown-dark:  #3E2723;
-  --color-orange:      #E65100;
-  --color-tan:         #D7C4A8;
-  --color-tan-light:   #EDE0CC;
-  --color-muted:       #8D7460;
+  --color-cream:       #F7F8F5;
+  --color-cream-dark:  #E9EDE7;
+  --color-red:         #1F4D3A;
+  --color-red-dark:    #153628;
+  --color-red-light:   #2F6B50;
+  --color-brown:       #3A423D;
+  --color-brown-dark:  #18201B;
+  --color-orange:      #A32D22;
+  --color-tan:         #C3CCC4;
+  --color-tan-light:   #DCE2DC;
+  --color-muted:       #5E6A62;
   --color-white:       #FFFFFF;
 
-  --font-display: 'Playfair Display', Georgia, serif;
-  --font-body:    'Lato', Arial, sans-serif;
+  --font-display: 'Libre Caslon Text', Georgia, serif;
+  --font-body:    'Source Sans 3', Arial, sans-serif;
 
-  --radius:       8px;
-  --radius-lg:    16px;
+  --radius:       2px;
+  --radius-lg:    2px;
   --max-width:    1200px;
   --transition:   0.25s ease;
 }
@@ -121,7 +124,7 @@ header {
 }
 
 header.scrolled {
-  box-shadow: 0 2px 16px rgba(62, 39, 35, 0.12);
+  box-shadow: 0 2px 16px rgba(24, 32, 27, 0.12);
 }
 
 .header-inner {
@@ -162,8 +165,6 @@ nav a {
   font-family: var(--font-body);
   font-size: 0.8rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
   color: var(--color-brown);
   padding: 0.5rem 0;
   position: relative;
@@ -217,7 +218,7 @@ nav a:hover::after {
   display: none;
   position: fixed;
   inset: 0;
-  background-color: rgba(253, 246, 236, 0.97);
+  background-color: rgba(247, 248, 245, 0.97);
   z-index: 99;
   flex-direction: column;
   justify-content: center;
@@ -290,9 +291,9 @@ main {
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(62, 39, 35, 0.75) 0%,
-    rgba(62, 39, 35, 0.55) 60%,
-    rgba(253, 246, 236, 0.9) 100%
+    rgba(24, 32, 27, 0.75) 0%,
+    rgba(24, 32, 27, 0.55) 60%,
+    rgba(247, 248, 245, 0.9) 100%
   );
   z-index: 1;
 }
@@ -308,8 +309,6 @@ main {
   font-family: var(--font-body);
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--color-red-light);
   margin-bottom: 1rem;
   display: block;
@@ -356,7 +355,6 @@ main {
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
   border-radius: 0;
   cursor: pointer;
   transition: all var(--transition);
@@ -373,8 +371,7 @@ main {
 .btn-primary:hover {
   background-color: var(--color-red-dark);
   border-color: var(--color-red-dark);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(139, 26, 26, 0.35);
+  box-shadow: 0 6px 20px rgba(31, 77, 58, 0.35);
 }
 
 .btn-outline {
@@ -411,8 +408,6 @@ main {
   font-family: var(--font-body);
   font-size: 0.7rem;
   font-weight: 700;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
   color: var(--color-red);
   display: block;
   margin-bottom: 0.75rem;
@@ -472,8 +467,6 @@ main {
   font-family: var(--font-body);
   font-size: 0.65rem;
   font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--color-muted);
 }
 
@@ -564,7 +557,7 @@ main {
   border: 1px solid var(--color-tan);
   border-radius: var(--radius-lg);
   padding: 3rem;
-  box-shadow: 0 4px 24px rgba(92, 64, 51, 0.08);
+  box-shadow: 0 4px 24px rgba(24, 32, 27, 0.08);
 }
 
 .contact-card h2 {
@@ -588,7 +581,7 @@ main {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background-color: rgba(139, 26, 26, 0.1);
+  background-color: rgba(31, 77, 58, 0.1);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -643,7 +636,7 @@ main {
   min-height: 420px;
   background-color: var(--color-tan-light);
   border: 1px solid var(--color-tan);
-  box-shadow: 0 4px 24px rgba(92, 64, 51, 0.08);
+  box-shadow: 0 4px 24px rgba(24, 32, 27, 0.08);
   position: relative;
   display: flex;
   align-items: center;
@@ -681,7 +674,6 @@ main {
   color: var(--color-red);
   font-size: 1.8rem;
   box-shadow: 0 4px 20px rgba(0,0,0,0.15);
-  animation: bounce 2s infinite;
 }
 
 @keyframes bounce {
@@ -694,7 +686,7 @@ main {
   font-size: 1.4rem;
   font-weight: 700;
   color: var(--color-brown);
-  background-color: rgba(253, 246, 236, 0.92);
+  background-color: rgba(247, 248, 245, 0.92);
   padding: 0.5rem 1.5rem;
   border-radius: 99px;
   box-shadow: 0 2px 12px rgba(0,0,0,0.1);
@@ -721,7 +713,7 @@ main {
   overflow: hidden;
   border-radius: var(--radius-lg);
   background-color: var(--color-tan);
-  box-shadow: 0 4px 16px rgba(92, 64, 51, 0.12);
+  box-shadow: 0 4px 16px rgba(24, 32, 27, 0.12);
   cursor: pointer;
 }
 
@@ -733,13 +725,12 @@ main {
 }
 
 .gallery-item:hover img {
-  transform: scale(1.1);
 }
 
 .gallery-item-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(62, 39, 35, 0.85) 0%, rgba(62, 39, 35, 0.15) 50%, transparent 100%);
+  background: linear-gradient(to top, rgba(24, 32, 27, 0.85) 0%, rgba(24, 32, 27, 0.15) 50%, transparent 100%);
   opacity: 0;
   transition: opacity 0.35s ease;
   display: flex;
@@ -842,7 +833,7 @@ main {
   border: 1px solid var(--color-tan);
   border-radius: var(--radius-lg);
   padding: 2.5rem;
-  box-shadow: 0 8px 40px rgba(92, 64, 51, 0.12);
+  box-shadow: 0 8px 40px rgba(24, 32, 27, 0.12);
   position: relative;
   overflow: hidden;
 }
@@ -854,7 +845,7 @@ main {
   right: 0;
   width: 120px;
   height: 120px;
-  background-color: rgba(139, 26, 26, 0.05);
+  background-color: rgba(31, 77, 58, 0.05);
   border-radius: 0 0 0 100%;
   pointer-events: none;
 }
@@ -913,7 +904,7 @@ main {
 .form-group select:focus,
 .form-group textarea:focus {
   border-color: var(--color-red);
-  box-shadow: 0 0 0 3px rgba(139, 26, 26, 0.12);
+  box-shadow: 0 0 0 3px rgba(31, 77, 58, 0.12);
 }
 
 .form-group textarea {
@@ -940,7 +931,6 @@ main {
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 0.05em;
-  text-transform: uppercase;
   cursor: pointer;
   transition: all var(--transition);
   margin-top: 0.5rem;
@@ -948,8 +938,7 @@ main {
 
 .btn-submit:hover {
   background-color: var(--color-red-dark);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(139, 26, 26, 0.3);
+  box-shadow: 0 6px 20px rgba(31, 77, 58, 0.3);
 }
 
 .btn-submit:active {
@@ -994,7 +983,7 @@ footer {
 
 .footer-brand p {
   font-size: 0.9rem;
-  color: rgba(253, 246, 236, 0.65);
+  color: rgba(247, 248, 245, 0.65);
   line-height: 1.8;
   max-width: 320px;
   margin-bottom: 1.5rem;
@@ -1009,7 +998,7 @@ footer {
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background-color: rgba(253, 246, 236, 0.1);
+  background-color: rgba(247, 248, 245, 0.1);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1037,9 +1026,9 @@ footer {
   display: flex;
   justify-content: space-between;
   font-size: 0.875rem;
-  color: rgba(253, 246, 236, 0.65);
+  color: rgba(247, 248, 245, 0.65);
   padding-bottom: 0.6rem;
-  border-bottom: 1px solid rgba(253, 246, 236, 0.08);
+  border-bottom: 1px solid rgba(247, 248, 245, 0.08);
 }
 
 .footer-col li.highlight {
@@ -1050,7 +1039,7 @@ footer {
 .footer-col address {
   font-style: normal;
   font-size: 0.875rem;
-  color: rgba(253, 246, 236, 0.65);
+  color: rgba(247, 248, 245, 0.65);
   line-height: 1.8;
 }
 
@@ -1065,17 +1054,16 @@ footer {
   max-width: var(--max-width);
   margin: 0 auto;
   padding-top: 2rem;
-  border-top: 1px solid rgba(253, 246, 236, 0.1);
+  border-top: 1px solid rgba(247, 248, 245, 0.1);
   text-align: center;
   font-size: 0.8rem;
-  color: rgba(253, 246, 236, 0.45);
+  color: rgba(247, 248, 245, 0.45);
 }
 
 /* ============================================================
    Page transition utility
    ============================================================ */
 .page-wrapper {
-  animation: fadeInUp 0.45s ease both;
 }
 
 @keyframes fadeInUp {
@@ -1154,3 +1142,8 @@ footer {
     gap: 2rem;
   }
 }
+
+.mobile-nav:not(.open) { visibility: hidden; }
+.map-link { align-self: start; color: var(--color-red); text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--color-orange); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
